@@ -13,7 +13,7 @@ h2{margin-top:24px}
 <body>
 
 <h1>WAQAS CHAT - Privacy Policy</h1>
-<p>Last updated: December 15, 2026</p>
+<p>Last updated: December 18, 2026</p>
 
 <p>WAQAS CHAT ("the app", "we") is a private messaging app. This policy explains what information we collect, how we use it, and your choices.</p>
 
@@ -23,13 +23,17 @@ h2{margin-top:24px}
 <li><b>Profile information:</b> your profile photo, About/status text, and last seen / online status.</li>
 <li><b>Messages and media:</b> text messages, photos, videos, voice messages, stories/status, and group details that you send or post.</li>
 <li><b>Call information:</b> voice and video call data is processed by our calling provider, ZEGOCLOUD, so that calls can work. Call history (who, when, duration) is stored in the app.</li>
+<li><b>Blocks and reports:</b> the list of users you block, and any report you send about a user or content, are saved in our Firebase database so that the block works and we can review the report.</li>
+<li><b>Activity status:</b> whether you are online, your last seen time, and short-lived "typing..." and "recording audio..." signals, which are shown to the people in that chat. You can control who sees your last seen in Settings.</li>
+<li><b>Device and technical information:</b> your phone model, login time and last-active time (shown in the "Logged-in Devices" screen so you can spot unknown logins), and a push notification token used to deliver notifications to your phone.</li>
 </ul>
 
 <h2>2. How we use your information</h2>
 <ul>
 <li>To create your account and log you in.</li>
 <li>To send and receive messages, media, stories and calls.</li>
-<li>To show message status (sent, delivered, read), last seen, and notifications.</li>
+<li>To show message status (sent, delivered, read), online and last seen, typing and recording status, and notifications.</li>
+<li>To send push notifications for new messages and incoming calls.</li>
 <li>To keep the app safe, prevent abuse, and fix problems.</li>
 </ul>
 
@@ -38,22 +42,37 @@ h2{margin-top:24px}
 <li><b>Microphone:</b> for voice messages and calls.</li>
 <li><b>Camera:</b> for taking photos/videos and video calls.</li>
 <li><b>Photos / files:</b> you choose pictures, videos and documents with the system picker to send them, and can save received files.</li>
-<li><b>Notifications:</b> to alert you about new messages and calls.</li>
-<li><b>Background service:</b> to receive messages and show notifications when the app is closed.</li>
+<li><b>Notifications:</b> to alert you about new messages and calls, including a full-screen incoming call alert on the lock screen.</li>
+<li><b>Background service:</b> to receive messages and show notifications when the app is closed, and to keep a voice message recording running while you use another screen.</li>
 </ul>
+<p>The app may open your phone's Autostart, Battery or Notification settings page only when you choose to, so that calls and messages reach you on time. The app does not change these settings by itself.</p>
 <p>We use these permissions only for the features described here.</p>
 
 <h2>4. Where your data is stored</h2>
-<p>Your account data and messages are stored using Google Firebase (Authentication, Cloud Firestore and Cloud Storage). Photos, videos and profile pictures that you send or post are stored in Firebase Cloud Storage, and voice messages and documents are stored in Cloud Firestore. Older videos may still be stored with Cloudinary, a third-party media service. Calls use ZEGOCLOUD. These providers process data on our behalf under their own privacy policies. Data is sent over secure (encrypted) connections.</p>
+<p>Your account data and messages are stored using Google Firebase (Authentication, Cloud Firestore, Realtime Database and Cloud Storage). Firebase Cloud Messaging and Cloud Functions are used to deliver notifications and keep message and online status up to date. Google may process this data on servers in different countries. Photos, videos and profile pictures that you send or post are stored in Firebase Cloud Storage, and voice messages and documents are stored in Cloud Firestore. Older videos may still be stored with Cloudinary, a third-party media service. Calls use ZEGOCLOUD. These providers process data on our behalf under their own privacy policies. Data is sent over secure (encrypted) connections.</p>
+<p><b>Google services used by the app (Firebase / Google Cloud):</b></p>
+<ul>
+<li><b>Firebase Authentication:</b> sign-in with email and password.</li>
+<li><b>Cloud Firestore:</b> messages, chats, groups, profile, call history, message status.</li>
+<li><b>Firebase Realtime Database:</b> online and last seen status.</li>
+<li><b>Cloud Storage for Firebase:</b> photos, videos, status/story media and profile pictures.</li>
+<li><b>Firebase Cloud Messaging (FCM):</b> push notifications for new messages and incoming calls. For this we store a push token for your device.</li>
+<li><b>Cloud Functions for Firebase (Google Cloud):</b> server code that sends notifications and keeps online and last seen status up to date.</li>
+</ul>
+<p>These Google services run on Google Cloud infrastructure and are covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
 <h2>5. Sharing of information</h2>
-<p>We do not sell your personal information. Your messages are visible only to the people in your chat or group. We may share information only if required by law or to protect the safety of users.</p>
+<p>We do not sell your personal information. Your messages are visible only to the people in your chat or group. Your email address is not shown to other users; other users see only your name, profile photo and About, as allowed by your privacy settings. We may share information only if required by law or to protect the safety of users.</p>
 
 <h2>6. Your choices and deleting your data</h2>
 <ul>
 <li>You can edit or remove your profile photo and About text in the app.</li>
 <li>You can delete messages and chats, and use disappearing messages.</li>
-<li>You can control who sees your last seen, profile photo and status in Settings, and you can block users.</li>
+<li>You can control who sees your last seen, profile photo and status in Settings.</li>
+<li><b>Block and unblock:</b> you can block any user, and unblock them again at any time.</li>
+<li><b>Report:</b> you can report a user who sends abusive, illegal or harmful content. Reports are saved in our Firebase database and reviewed by us, and we may remove content or suspend the account if the rules were broken.</li>
+<li><b>Saved contact names:</b> you can save another user under any name you like, and you can delete that saved contact at any time. This saved name is for your own use.</li>
+<li><b>Logged-in devices:</b> in Settings you can see the phones that are logged in to your account. If you see a phone you do not know, you can remove it (a phone can remove phones that logged in after it), and then change your password.</li>
 <li><b>Delete your account:</b> you can delete your account and data from the app's Settings. You can also email us at mohdwaqas1577@gmail.com and we will delete your account and its data.</li>
 </ul>
 
